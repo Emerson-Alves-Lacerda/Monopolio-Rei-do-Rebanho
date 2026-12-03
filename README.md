@@ -1,4 +1,4 @@
-# Monopólio: Rei do Rebanho 🐄
+# Moonopólio: Rei do Rebanho 🐄
 
 Jogo digital de tabuleiro com temática de pecuária, desenvolvido em **Unity 2019.4** e **C#**. Os jogadores administram uma fazenda, adquirem animais e propriedades, negociam insumos e enfrentam acontecimentos que alteram o rumo da partida.
 
