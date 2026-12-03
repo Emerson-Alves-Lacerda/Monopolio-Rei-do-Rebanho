@@ -57,7 +57,8 @@ README.md          # Documentação do jogo
 
 ## Capturas de tela
 
-Adicionar
+<img width="1366" height="768" alt="Captura de Tela (532)" src="https://github.com/user-attachments/assets/429d1c71-1418-4365-b3a5-95c49d89fc85" />
+
 
 ## Créditos e direitos de uso
 
