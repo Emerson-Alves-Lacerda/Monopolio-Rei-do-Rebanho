@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fafde9126974a342961c1e044b7529f, type: 3}
+  m_Name: Holandesa_Comum
+  m_EditorClassIdentifier: 
+  nomeAnimal: Holandesa
+  aptidao: 0
+  caracteristicaPrincipal: 
+  descricaoHabilidade: 
+  habilidade: 3
+  producaoLeite: 4
+  producaoCarne: 0
+  preco: 300
+  linhagemPura: 0
+  imagem: {fileID: 21300000, guid: baae86ce03f2246429ddec7dcc181cae, type: 3}

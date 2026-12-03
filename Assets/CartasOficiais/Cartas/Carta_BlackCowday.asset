@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e3628ea746cd6d4789ab890f8f7c764, type: 3}
+  m_Name: Carta_BlackCowday
+  m_EditorClassIdentifier: 
+  titulo: Black Cowday
+  descricao: "O banco vai pagar metade do valor do pr\xF3ximo animal que voc\xEA
+    comprar, seja do ma\xE7o ou do Mercado Central."
+  grupo: 1
+  tipo: 2
+  efeito: 0
+  valor: 0
+  imagem: {fileID: 21300000, guid: 3acf6a7eb39274244bc644f51834a5f0, type: 3}

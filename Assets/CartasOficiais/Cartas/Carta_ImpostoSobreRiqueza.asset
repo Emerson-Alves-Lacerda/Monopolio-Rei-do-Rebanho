@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e3628ea746cd6d4789ab890f8f7c764, type: 3}
+  m_Name: Carta_ImpostoSobreRiqueza
+  m_EditorClassIdentifier: 
+  titulo: Imposto sobre Riqueza
+  descricao: "O jogador com mais propriedades paga $150 ao jogador com menos propriedades
+    (em caso de empate, o valor \xE9 dividido entre os que v\xE3o receber e/ou pagar)."
+  grupo: 1
+  tipo: 3
+  efeito: 0
+  valor: 0
+  imagem: {fileID: 21300000, guid: d072ce2761f1dbd4182bdf750eb31ccb, type: 3}

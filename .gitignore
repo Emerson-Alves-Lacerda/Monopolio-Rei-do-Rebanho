@@ -1,0 +1,52 @@
+# Unity - use na raiz do projeto
+# Referência: https://github.com/github/gitignore/blob/main/Unity.gitignore
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta
+
+# Visual Studio, Rider e arquivos gerados por IDE
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.DotSettings.user
+
+# Temporários e logs
+*.log
+*.tmp
+*.bak
+*.swp
+*.blend1
+*.blend1.meta
+sysinfo.txt
+mono_crash.*
+
+# Pacotes e binários de distribuição gerados
+*.unitypackage
+*.unitypackage.meta
+*.apk
+*.aab
+*.obb
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+*_BurstDebugInformation_DoNotShip/
+
+# NÃO ignore Assets/, Packages/, ProjectSettings/ nem os arquivos *.meta
+# NÃO ignore os materiais .mat nem cenas .unity

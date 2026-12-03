@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fafde9126974a342961c1e044b7529f, type: 3}
+  m_Name: Gir Leiteiro_Comum
+  m_EditorClassIdentifier: 
+  nomeAnimal: Gir Leiteiro
+  aptidao: 0
+  caracteristicaPrincipal: 
+  descricaoHabilidade: 
+  habilidade: 5
+  producaoLeite: 2
+  producaoCarne: 0
+  preco: 220
+  linhagemPura: 0
+  imagem: {fileID: 21300000, guid: 395681e8e8ccffa43a672f6f0bd4af2f, type: 3}

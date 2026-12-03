@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e3628ea746cd6d4789ab890f8f7c764, type: 3}
+  m_Name: Blefe do Vaqueiro
+  m_EditorClassIdentifier: 
+  titulo: Blefe do Vaqueiro
+  descricao: "Tente roubar um animal aleat\xF3rio de outro jogador. O Texas Longhorn
+    ou uma Cerca El\xE9trica Refor\xE7ada podem impedir o roubo."
+  grupo: 0
+  tipo: 0
+  efeito: 4
+  valor: 0
+  imagem: {fileID: 0}

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e3628ea746cd6d4789ab890f8f7c764, type: 3}
+  m_Name: "Pane no Painel El\xE9trico"
+  m_EditorClassIdentifier: 
+  titulo: "Pane no Painel El\xE9trico"
+  descricao: "Uma falha el\xE9trica atinge sua fazenda e voc\xEA perde o pr\xF3ximo
+    turno. Gir Leiteiro recebe seu b\xF4nus de Resili\xEAncia Tropical."
+  grupo: 1
+  tipo: 3
+  efeito: 12
+  valor: 0
+  imagem: {fileID: 0}
