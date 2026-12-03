@@ -2,8 +2,6 @@
 
 Jogo digital de tabuleiro com temática de pecuária, desenvolvido em **Unity 2019.4** e **C#**. Os jogadores administram uma fazenda, adquirem animais e propriedades, negociam insumos e enfrentam acontecimentos que alteram o rumo da partida.
 
-> **Estado:** projeto jogável.
-
 ## Sobre o jogo
 
 A proposta combina estratégia, gestão de recursos e eventos aleatórios em um tabuleiro de **40 casas**. Cada participante precisa equilibrar dinheiro, propriedades, rebanho e produção para cumprir as metas selecionadas antes da partida.
