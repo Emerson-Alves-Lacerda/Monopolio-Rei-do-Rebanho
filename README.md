@@ -2,11 +2,10 @@
 
 Jogo digital de tabuleiro com temática de pecuária, desenvolvido em **Unity 2019.4** e **C#**. Os jogadores administram uma fazenda, adquirem animais e propriedades, negociam insumos e enfrentam acontecimentos que alteram o rumo da partida.
 
-# Documentos
+## Documentos
 
 **Apresentação do trabalho:**
-[Moonopólio Rei do Rebanho V19H38.pdf](https://github.com/user-attachments/files/35838268/Moonopolio.Rei.do.Rebanho.V19H38.pdf)
-[Moonopólio Rei do Rebanho V19H38.pptx](https://github.com/user-attachments/files/35838275/Moonopolio.Rei.do.Rebanho.V19H38.pptx)
+[Moonopólio Rei do Rebanho.pptx](https://github.com/user-attachments/files/35838275/Moonopolio.Rei.do.Rebanho.V19H38.pptx)
 
 
 
