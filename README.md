@@ -2,7 +2,7 @@
 
 Jogo digital de tabuleiro com temática de pecuária, desenvolvido em **Unity 2019.4** e **C#**. Os jogadores administram uma fazenda, adquirem animais e propriedades, negociam insumos e enfrentam acontecimentos que alteram o rumo da partida.
 
-> **Estado:** projeto jogável, com ajustes finais de interface e compatibilidade do dado 3D no executável.
+> **Estado:** projeto jogável.
 
 ## Sobre o jogo
 
@@ -57,20 +57,10 @@ README.md          # Documentação do jogo
 .gitignore         # Arquivos gerados que não entram no Git
 ```
 
-Os arquivos `.meta` pertencentes aos recursos do Unity **devem ser mantidos** no repositório.
-
 ## Capturas de tela
 
-Adicione aqui, quando disponíveis, capturas do **menu principal**, do **tabuleiro em partida**, do **mercado** e das **cartas**. Uma boa opção é criar `docs/imagens/` e inserir os links das imagens nesta seção.
-
-## Estado atual e limitações
-
-- Modo contra CPU: **não implementado**; o modo disponível é multiplayer local.
-- Dado 3D: em validação no executável Windows; o projeto pode usar uma representação 2D como alternativa.
-- O conteúdo e o funcionamento podem receber ajustes após os testes finais.
+Adicionar
 
 ## Créditos e direitos de uso
 
-Projeto desenvolvido em equipe. Inclua aqui os nomes dos integrantes e a atribuição das artes, das cartas e de eventuais recursos externos utilizados.
-
-**Importante:** o código-fonte e os recursos gráficos podem ter autorias e permissões diferentes. A publicação deste repositório não significa, por si só, que terceiros estejam autorizados a reutilizar todos os arquivos. Uma licença deve ser escolhida com a concordância dos autores e de acordo com as licenças dos recursos de terceiros.
+Projeto desenvolvido em equipe. Emerson Emanoel Alves Lacerda (Programador), 
