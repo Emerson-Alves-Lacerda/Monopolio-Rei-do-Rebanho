@@ -58,6 +58,11 @@ README.md          # Documentação do jogo
 ## Capturas de tela
 
 <img width="1366" height="768" alt="Captura de Tela (532)" src="https://github.com/user-attachments/assets/429d1c71-1418-4365-b3a5-95c49d89fc85" />
+<img width="1366" height="768" alt="Captura de Tela (533)" src="https://github.com/user-attachments/assets/25a95533-4f61-4d59-a1fe-740618cd4021" />
+<img width="1366" height="768" alt="Captura de Tela (534)" src="https://github.com/user-attachments/assets/4d390889-dbb1-4476-8541-2835a0c88b0d" />
+<img width="1366" height="768" alt="Captura de Tela (535)" src="https://github.com/user-attachments/assets/b99cd2fe-dc0e-4d43-9e92-c76cc6145053" />
+<img width="1366" height="768" alt="Captura de Tela (536)" src="https://github.com/user-attachments/assets/50e1af9f-a3ac-4ad5-b767-4af35c732507" />
+<img width="1366" height="768" alt="Captura de Tela (537)" src="https://github.com/user-attachments/assets/20be6b9f-697c-4ac7-9ced-e3d358bf9a26" />
 
 
 ## Créditos e direitos de uso
