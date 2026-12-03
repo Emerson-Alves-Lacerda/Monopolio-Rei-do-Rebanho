@@ -6,6 +6,7 @@ Jogo digital de tabuleiro com temática de pecuária, desenvolvido em **Unity 20
 
 **Apresentação do trabalho:**
 [Moonopólio Rei do Rebanho.pptx](https://github.com/user-attachments/files/35838275/Moonopolio.Rei.do.Rebanho.V19H38.pptx)
+
 **HDC:**
 [HCD_template.docx](https://github.com/user-attachments/files/35838616/HCD_template.1.docx)
 
