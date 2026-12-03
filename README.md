@@ -6,12 +6,19 @@ Jogo digital de tabuleiro com temática de pecuária, desenvolvido em **Unity 20
 
 **Apresentação do trabalho:**
 [Moonopólio Rei do Rebanho.pptx](https://github.com/user-attachments/files/35838275/Moonopolio.Rei.do.Rebanho.V19H38.pptx)
-
-
+**HDC:**
+[HCD_template.docx](https://github.com/user-attachments/files/35838616/HCD_template.1.docx)
 
 ## Sobre o jogo
 
 A proposta combina estratégia, gestão de recursos e eventos aleatórios em um tabuleiro de **40 casas**. Cada participante precisa equilibrar dinheiro, propriedades, rebanho e produção para cumprir as metas selecionadas antes da partida.
+
+## Manual
+
+<img width="1366" height="768" alt="Captura de Tela (538)" src="https://github.com/user-attachments/assets/801d6c9f-7699-4a53-8407-efa3e0e8b3a5" />
+<img width="1366" height="768" alt="Captura de Tela (539)" src="https://github.com/user-attachments/assets/a4f64fb0-1de6-47e5-992d-0542aaabee03" />
+<img width="1366" height="768" alt="Captura de Tela (540)" src="https://github.com/user-attachments/assets/dd80e68d-9e8e-4655-9e18-51032409182c" />
+<img width="1366" height="768" alt="Captura de Tela (541)" src="https://github.com/user-attachments/assets/96db9526-f14a-4e67-80b3-eb7e650665e5" />
 
 ## Funcionalidades
 
