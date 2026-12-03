@@ -61,4 +61,4 @@ Adicionar
 
 ## Créditos e direitos de uso
 
-Projeto desenvolvido em equipe. Emerson Emanoel Alves Lacerda (Programador), 
+Projeto desenvolvido em equipe. Emerson Emanoel Alves Lacerda (Programador), Jauann Dremelly Souza (Design) e Wylliam Marinho Rufino (Idealizador).
